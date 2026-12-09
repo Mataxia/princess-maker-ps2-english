@@ -14,8 +14,10 @@ An English translation patch for the 2004 Japanese PlayStation 2 release of *Pri
   <img src="screenshots/main.png" width="32%">
   <img src="screenshots/stats.png" width="32%">
   <img src="screenshots/battle.png" width="32%">
+</p>
+<p align="center">
   <img src="screenshots/shop.png" width="32%">
-  <img src="screenshots/work.png" width="32%"> 
+  <img src="screenshots/work.png" width="32%">
 </p>
 
 ## About
