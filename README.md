@@ -4,13 +4,11 @@
 
 An English translation patch for the 2004 Japanese PlayStation 2 release of *Princess Maker*.
 
-| | |
-|---|---|
-| **Game** | Princess Maker (プリンセスメーカー) |
-| **Platform** | PlayStation 2 |
-| **Serial** | SLPS-20361 |
-| **Developer** | Gainax Network Systems |
-| **Publisher** | GeneX (April 28, 2004) |
+- **Game:** Princess Maker (プリンセスメーカー)
+- **Platform:** PlayStation 2
+- **Serial:** SLPS-20361
+- **Developer:** Gainax Network Systems
+- **Publisher:** GeneX (April 28, 2004)
 
 ## About
 
@@ -26,13 +24,11 @@ Get the latest patch from the [Releases](../../releases) page.
 
 The patch must be applied to this exact disc image (Redump-style `.bin`/`.cue`):
 
-| | |
-|---|---|
-| **File** | `Princess Maker (Japan).bin` |
-| **Size** | 364,950,432 bytes |
-| **CRC32** | `4B400E64` |
-| **MD5** | `07D83C3AC1EE09380717D2BD83D835F8` |
-| **SHA-1** | `03CDED73A603AB921AA8AA56E93CFD660EB4DC67` |
+- **File:** `Princess Maker (Japan).bin`
+- **Size:** 364,950,432 bytes
+- **CRC32:** `4B400E64`
+- **MD5:** `07D83C3AC1EE09380717D2BD83D835F8`
+- **SHA-1:** `03CDED73A603AB921AA8AA56E93CFD660EB4DC67`
 
 The patch will not apply to a different dump. This repository does not include the game, and I can't help you get it.
 
