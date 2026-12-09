@@ -10,6 +10,14 @@ An English translation patch for the 2004 Japanese PlayStation 2 release of *Pri
 - **Developer:** Gainax Network Systems
 - **Publisher:** GeneX (April 28, 2004)
 
+<p align="center">
+  <img src="screenshots/main.png" width="32%">
+  <img src="screenshots/stats.png" width="32%">
+  <img src="screenshots/battle.png" width="32%">
+  <img src="screenshots/shop.png" width="32%">
+  <img src="screenshots/work.png" width="32%"> 
+</p>
+
 ## About
 
 This patch translates the game into English, including menus, dialogue, events, battles, item and job descriptions, monster and tournament names, and endings.
